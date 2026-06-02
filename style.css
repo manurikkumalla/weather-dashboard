@@ -1,0 +1,17 @@
+:root {
+    --weather-blue: #0f172a;
+    --cyan: #06b6d4;
+    --border-light: rgba(255, 255, 255, 0.08);
+}
+body { background: linear-gradient(135deg, #1e3a8a, #0f172a); color: #f3f4f6; font-family: 'Outfit', sans-serif; min-height: 100vh; }
+.icon-circle { background: linear-gradient(135deg, #06b6d4, #3b82f6); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 12px; }
+.glass-card { background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-light); border-radius: 16px; backdrop-filter: blur(10px); }
+.search-input { background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-light); color: white !important; }
+.search-input:focus { background: rgba(255, 255, 255, 0.08); border-color: var(--cyan); box-shadow: none; }
+.btn-weather { background-color: var(--cyan); border: none; color: #0f172a; border-top-right-radius: 10px; border-bottom-right-radius: 10px; }
+.text-light-muted { color: rgba(255, 255, 255, 0.6); }
+.text-cyan { color: var(--cyan) !important; }
+.border-light-divider { border-color: var(--border-light) !important; }
+.forecast-card { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-light); border-radius: 12px; }
+.history-badge { background: rgba(255, 255, 255, 0.08); border: 1px solid var(--border-light); color: white; cursor: pointer; border-radius: 8px; padding: 6px 12px; font-size: 0.85rem; }
+.history-badge:hover { background: var(--cyan); color: #0f172a; }
