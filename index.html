@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container py-4">
+        <header class="mb-4 pb-3 border-bottom border-light">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-6 d-flex align-items-center">
+                    <div class="icon-circle me-3"><i class="fa-solid fa-cloud-sun-rain text-white fs-4"></i></div>
+                    <div>
+                        <h1 class="h3 mb-0 fw-bold text-white">Weather Dashboard</h1>
+                        <small class="text-light-muted">Real-time coordinates-based weather forecasts</small>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <input type="text" id="citySearch" class="form-control search-input" placeholder="Search major city (e.g. London, New York)">
+                        <button id="searchBtn" class="btn btn-weather"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="glass-card text-center p-4 h-100">
+                    <h5 class="fw-bold text-white mb-2" id="cityName">London</h5>
+                    <p class="text-light-muted mb-4" id="weatherDate">Loading date...</p>
+                    <div class="weather-icon-large my-4 text-white">
+                        <i id="mainWeatherIcon" class="fa-solid fa-cloud-sun fa-5x"></i>
+                    </div>
+                    <h2 class="display-3 fw-bold text-white mb-1" id="mainTemp">--°C</h2>
+                    <h5 class="text-white mb-4" id="weatherDesc">Loading...</h5>
+                    <div class="row g-2 border-top border-light-divider pt-3 text-start">
+                        <div class="col-6">
+                            <small class="text-light-muted d-block"><i class="fa-solid fa-wind me-1 text-cyan"></i>Wind</small>
+                            <span class="text-white fw-bold" id="windSpeed">0 km/h</span>
+                        </div>
+                        <div class="col-6">
+                            <small class="text-light-muted d-block"><i class="fa-solid fa-droplet me-1 text-cyan"></i>Humidity</small>
+                            <span class="text-white fw-bold" id="humidity">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="glass-card p-4 h-100">
+                    <h5 class="fw-bold text-white mb-4"><i class="fa-solid fa-calendar-days text-cyan me-2"></i>5-Day Weather Forecast</h5>
+                    <div class="row g-3 row-cols-2 row-cols-md-5" id="forecastGrid">
+                        <!-- Forecast items -->
+                    </div>
+                    <div class="mt-4 pt-3 border-top border-light-divider">
+                        <h6 class="fw-semibold text-white mb-3">Recent Searches</h6>
+                        <div id="historyContainer" class="d-flex flex-wrap gap-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
